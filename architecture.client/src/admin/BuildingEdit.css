@@ -1,0 +1,34 @@
+/* #root {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem;
+} */
+
+.form-group {
+    display:flex;
+    text-align: left;
+    color: #808080;
+    flex-direction: column;
+}
+
+.form-group label{
+    padding-right:30px;
+    line-height: 36px;
+    margin-right: 20px;
+}
+
+.form-group input[type="checkbox"]{
+    width: auto !important;
+    height: auto !important;
+}
+
+.input-details-text{
+    width: 100%;
+}
+.txt-right{
+    margin:10px;
+}
+.mt-0{
+    margin-top: 0!important;
+}

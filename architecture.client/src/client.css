@@ -1,0 +1,50 @@
+.floating-contact-btn {
+  position: fixed;
+  right: 70px;
+  bottom: 20px;
+  width: 70px;
+  height: 70px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, rgb(22, 33, 62) 0%, rgb(0, 0, 0) 50%, rgb(22, 33, 62) 100%);
+  color: #ffffff;
+  text-decoration: none;
+
+  box-shadow: 0 0 28px rgba(215, 215, 215, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  z-index: 999;
+
+  transition:
+    transform 120ms ease,
+    background-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.floating-contact-btn:hover {
+  background: linear-gradient(135deg, rgb(0, 0, 0) 0%, rgb(22, 33, 62) 50%, rgb(0, 0, 0) 100%);
+  box-shadow: 0 0 34px rgba(215, 215, 215, 0.34);
+}
+
+.floating-contact-btn:active {
+  transform: translateY(0px);
+}
+
+.floating-contact-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(156, 195, 255, 0.35),
+    0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+.nav-link-cta {
+  background: rgba(156, 195, 255, 0.12);
+  border: 1px solid rgba(156, 195, 255, 0.22);
+}
+
+.floating-contact-btn svg,
+.floating-contact-btn .svg-inline--fa {
+  width: 20px;
+  height: 20px;
+}

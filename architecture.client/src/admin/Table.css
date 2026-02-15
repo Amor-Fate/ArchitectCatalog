@@ -1,0 +1,38 @@
+th, td {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+.admin-table{
+    width: 100%;
+}
+.admin-table th{
+    border-radius: 12px 0;
+}
+
+.admin-table .admin-column-action{
+    width: 5rem;
+}
+
+.admin-table .admin-table-header{
+    background-color: #6c7ae0;
+    line-height: 2rem;
+    color: #fff;
+    border-radius:5px 0;
+}
+
+.admin-table tr{
+    border: 1px solid #bebebe;
+    color: #808080;
+}
+
+.admin-table tbody tr:nth-of-type(even){
+    background-color: #e7e3ee;
+}
+
+h2 {
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 0;
+
+}

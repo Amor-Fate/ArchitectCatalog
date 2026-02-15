@@ -1,0 +1,193 @@
+/* Button that opens the dialog (envelope icon) */
+.contact-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+  border-radius: 9999px;
+
+  background: rgba(52, 73, 94, 0.18);
+  border: 1px solid rgba(52, 73, 94, 0.55);
+  color: #e8eef5;
+
+  cursor: pointer;
+  transition:
+    transform 120ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease;
+
+  float: right;
+}
+
+.contact-action:hover {
+  background: rgba(156, 195, 255, 0.16);
+  border-color: rgba(156, 195, 255, 0.45);
+  transform: translateY(-1px);
+}
+
+.contact-action:active {
+  transform: translateY(0);
+}
+
+.contact-action:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(156, 195, 255, 0.35);
+}
+
+/* Dialog base */
+.send-email-dialog {
+  width: min(560px, calc(100% - 28px));
+  border: 0;
+  padding: 0;
+  border-radius: 14px;
+  background: #121a22;
+  color: #e8eef5;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+}
+
+/* Backdrop */
+.send-email-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(2px);
+}
+
+/* Inner content */
+.send-email-dialog-content {
+  padding: 18px 18px 16px 18px;
+}
+
+.send-email-dialog-content h3 {
+  margin: 0 0 14px 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* Form rows */
+.send-email-dialog .form-row {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.send-email-dialog .form-row label {
+  font-size: 0.92rem;
+  color: rgba(232, 238, 245, 0.78);
+}
+
+.send-email-dialog .form-row input,
+.send-email-dialog .form-row textarea {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid rgba(52, 73, 94, 0.65);
+  background: rgba(15, 20, 26, 0.75);
+  color: #e8eef5;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  outline: none;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease;
+}
+
+.send-email-dialog .form-row textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.send-email-dialog .form-row input::placeholder,
+.send-email-dialog .form-row textarea::placeholder {
+  color: rgba(232, 238, 245, 0.45);
+}
+
+.send-email-dialog .form-row input:focus,
+.send-email-dialog .form-row textarea:focus {
+  border-color: rgba(156, 195, 255, 0.65);
+  box-shadow: 0 0 0 3px rgba(156, 195, 255, 0.18);
+  background: rgba(15, 20, 26, 0.92);
+}
+
+/* Validation / status messages */
+.form-error,
+.form-success {
+  margin: 10px 0 8px 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  line-height: 1.25rem;
+}
+
+.form-error {
+  background: rgba(231, 76, 60, 0.14);
+  border: 1px solid rgba(231, 76, 60, 0.35);
+  color: rgba(255, 210, 205, 0.95);
+}
+
+.form-success {
+  background: rgba(46, 204, 113, 0.14);
+  border: 1px solid rgba(46, 204, 113, 0.32);
+  color: rgba(210, 255, 226, 0.95);
+}
+
+/* Action buttons */
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.dialog-actions button {
+  border-radius: 10px;
+  border: 1px solid rgba(52, 73, 94, 0.65);
+  padding: 10px 12px;
+  background: rgba(52, 73, 94, 0.2);
+  color: #e8eef5;
+  cursor: pointer;
+  transition:
+    transform 120ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    opacity 160ms ease;
+}
+
+.dialog-actions button:hover {
+  background: rgba(156, 195, 255, 0.14);
+  border-color: rgba(156, 195, 255, 0.45);
+  transform: translateY(-1px);
+}
+
+.dialog-actions button:active {
+  transform: translateY(0);
+}
+
+.dialog-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Primary button (first one: Send) */
+.dialog-actions button:first-child {
+  background: #34495e;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.dialog-actions button:first-child:hover {
+  background: #3e5870;
+}
+
+/* Small screens */
+@media (max-width: 420px) {
+  .send-email-dialog-content {
+    padding: 16px 14px 14px 14px;
+  }
+
+  .dialog-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
